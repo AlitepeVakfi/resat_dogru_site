@@ -183,6 +183,12 @@
         "news_5_body_3": "Programda gönül medeniyetimizin iletişim dilini oluşturan samimiyet, saygı, sabır ve karşıdakini anlamaya çalışma gibi değerler ile gündelik ilişkilerde odaklanmanın ve karşıdakini gerçekten dinlemenin önemi ele alındı.",
         "news_5_body_4": "Programın sonunda Dr. Reşat Doğru, konuşmacı İlhan Tatar’a plaket takdim etti.",
         "news_5_body_5": "Konferans, plaket takdiminin ardından çekilen hatıra fotoğrafıyla sona erdi.",
+        "news_6_category": "Konferans",
+        "news_6_title": "“Din-Dünya İlişkisi” konferansı",
+        "news_6_summary": "Ali Tepe Vakfı’nda düzenlenen “Din-Dünya İlişkisi” konferansına Eski Ankara Milletvekili Prof. Dr. Mustafa Erdem konuşmacı olarak katıldı. Vakfın mütevelli heyeti başkanlığını yürüten Dr. Reşat Doğru’nun davetiyle düzenlenen programda din ile dünya hayatı arasındaki ilişki ele alındı.",
+        "news_6_body_1": "Eski Devlet Bakanı Dr. Reşat Doğru’nun mütevelli heyeti başkanlığını yürüttüğü Ali Tepe Sağlık, Eğitim ve Teşvik Vakfı’nda “Din-Dünya İlişkisi” konferansı, 5 Aralık 2026 Cumartesi günü saat 14.00’te yapıldı. Konferansa Eski Ankara Milletvekili Prof. Dr. Mustafa Erdem konuşmacı olarak katıldı.",
+        "news_6_body_2": "Doğru’nun davetiyle düzenlenen programda Prof. Dr. Mustafa Erdem, din ile dünya hayatı arasındaki ilişkiyi ele aldı.",
+        "news_6_body_3": "Konferans, konuşmanın ardından sona erdi.",
         "news_all": "Tüm haberler",
         "news_back": "Haberlere dön",
         "news_photos": "Fotoğraflar",
@@ -366,6 +372,12 @@
         "news_5_body_3": "The program discussed values that shape the communication language of our civilization of the heart, such as sincerity, respect, patience and striving to understand the other person, as well as the importance of focus and truly listening to others in daily relationships.",
         "news_5_body_4": "At the end of the program, Dr. Reşat Doğru presented a plaque to İlhan Tatar.",
         "news_5_body_5": "The conference ended with a commemorative photograph taken after the plaque presentation.",
+        "news_6_category": "Conference",
+        "news_6_title": "The “Religion and the World” conference",
+        "news_6_summary": "Former Ankara MP Prof. Dr. Mustafa Erdem was the speaker at the “Religion and the World” conference held at the Ali Tepe Foundation. The program, organized at the invitation of Dr. Reşat Doğru, who chairs the foundation’s Board of Trustees, addressed the relationship between religion and worldly life.",
+        "news_6_body_1": "The “Religion and the World” conference was held on Saturday, December 5, 2026, at 14:00 at the Ali Tepe Health, Education and Incentive Foundation, whose Board of Trustees is chaired by former Minister of State Dr. Reşat Doğru. Former Ankara MP Prof. Dr. Mustafa Erdem was the speaker.",
+        "news_6_body_2": "The program was organized at the invitation of Doğru, and Prof. Dr. Mustafa Erdem addressed the relationship between religion and worldly life in his talk.",
+        "news_6_body_3": "The conference ended after the talk.",
         "news_all": "All news",
         "news_back": "Back to news",
         "news_photos": "Photos",
@@ -386,6 +398,42 @@
         ]
     },
     "news": [
+        {
+            "id": 6,
+            "slug": "din-dunya-iliskisi-konferansi",
+            "date": "2026-12-05",
+            "focus": "50% 50%",
+            "photos": [
+                {
+                    "src": "/assets/images/news/din-dunya-iliskisi/foto_1.webp",
+                    "alt": {
+                        "tr": "“Din-Dünya İlişkisi” konferansında konuşmacı Prof. Dr. Mustafa Erdem ve dinleyiciler",
+                        "en": "Speaker Prof. Dr. Mustafa Erdem and the audience at the “Religion and the World” conference"
+                    }
+                },
+                {
+                    "src": "/assets/images/news/din-dunya-iliskisi/foto_2.webp",
+                    "alt": {
+                        "tr": "Prof. Dr. Mustafa Erdem kürsüde konuşurken",
+                        "en": "Prof. Dr. Mustafa Erdem speaking at the podium"
+                    }
+                },
+                {
+                    "src": "/assets/images/news/din-dunya-iliskisi/foto_3.webp",
+                    "alt": {
+                        "tr": "Konferansta konuşmacı ve geniş dinleyici topluluğu",
+                        "en": "The speaker and a large audience at the conference"
+                    }
+                },
+                {
+                    "src": "/assets/images/news/din-dunya-iliskisi/foto_4.webp",
+                    "alt": {
+                        "tr": "“Din-Dünya İlişkisi” konferansını takip eden dinleyiciler",
+                        "en": "Audience members following the “Religion and the World” conference"
+                    }
+                }
+            ]
+        },
         {
             "id": 5,
             "slug": "gonul-medeniyetimizin-iletisim-dili-konferansi",
