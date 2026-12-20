@@ -11,7 +11,7 @@ let currentLang = 'tr';
 // =====================
 async function loadContent() {
     try {
-        const response = await fetch('/content.json?v=20261220-din-dunya-iliskisi-1', { cache: 'no-cache' });
+        const response = await fetch('/content.json?v=20261220-anma-programi-1', { cache: 'no-cache' });
         const data = await response.json();
         translations = data;
 
@@ -352,6 +352,21 @@ document.addEventListener('DOMContentLoaded', function () {
     });
     document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') closeLightbox();
+    });
+
+    // Video kapakları: YouTube bağlantısı eklenince tıklamayla oynatıcıya dönüşür
+    document.querySelectorAll('.news-video-play').forEach((button) => {
+        button.addEventListener('click', () => {
+            const frame = button.closest('.news-video-frame');
+            const videoId = frame?.dataset.youtube;
+            if (!frame || !videoId) return;
+            const iframe = document.createElement('iframe');
+            iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
+            iframe.title = translations[currentLang]?.news_video_title || 'Video';
+            iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+            iframe.allowFullscreen = true;
+            frame.replaceChildren(iframe);
+        });
     });
 
     // Contact form

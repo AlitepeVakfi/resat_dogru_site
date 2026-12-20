@@ -189,6 +189,19 @@
         "news_6_body_1": "Eski Devlet Bakanı Dr. Reşat Doğru’nun mütevelli heyeti başkanlığını yürüttüğü Ali Tepe Sağlık, Eğitim ve Teşvik Vakfı’nda “Din-Dünya İlişkisi” konferansı, 5 Aralık 2026 Cumartesi günü saat 14.00’te yapıldı. Konferansa Eski Ankara Milletvekili Prof. Dr. Mustafa Erdem konuşmacı olarak katıldı.",
         "news_6_body_2": "Doğru’nun davetiyle düzenlenen programda Prof. Dr. Mustafa Erdem, din ile dünya hayatı arasındaki ilişkiyi ele aldı.",
         "news_6_body_3": "Konferans, konuşmanın ardından sona erdi.",
+        "news_7_category": "Anma Programı",
+        "news_7_title": "Ali Tepe, Orhan Ziya Diren ve Osman Baş için anma programı",
+        "news_7_summary": "Ali Tepe Vakfı’nda düzenlenen anma programında Ali Tepe, Orhan Ziya Diren ve Osman Baş rahmetle anıldı. Vakfın mütevelli heyeti başkanlığını yürüten Dr. Reşat Doğru da programda bir konuşma yaptı.",
+        "news_7_body_1": "Eski Devlet Bakanı Dr. Reşat Doğru’nun mütevelli heyeti başkanlığını yürüttüğü Ali Tepe Sağlık, Eğitim ve Teşvik Vakfı’nda, Ali Tepe, Orhan Ziya Diren ve Osman Baş için 19 Aralık 2026 Cumartesi günü saat 14.00’te anma programı düzenlendi.",
+        "news_7_body_2": "Programda Kur’an-ı Kerim tilaveti ve dualar edildi, merhumların hatıraları yâd edildi.",
+        "news_7_body_3": "Doğru da programda bir konuşma yaptı.",
+        "news_7_body_4": "Anma programına çok sayıda davetli katıldı.",
+        "news_video_eyebrow": "Video",
+        "news_video_title": "Anma programı videosu",
+        "news_video_note": "Programdan görüntüleri YouTube üzerinden izleyebilirsiniz.",
+        "news_video_play": "Videoyu oynat",
+        "news_video_badge": "YouTube",
+        "news_video_pending": "YouTube bağlantısı eklenecek",
         "news_all": "Tüm haberler",
         "news_back": "Haberlere dön",
         "news_photos": "Fotoğraflar",
@@ -378,6 +391,19 @@
         "news_6_body_1": "The “Religion and the World” conference was held on Saturday, December 5, 2026, at 14:00 at the Ali Tepe Health, Education and Incentive Foundation, whose Board of Trustees is chaired by former Minister of State Dr. Reşat Doğru. Former Ankara MP Prof. Dr. Mustafa Erdem was the speaker.",
         "news_6_body_2": "The program was organized at the invitation of Doğru, and Prof. Dr. Mustafa Erdem addressed the relationship between religion and worldly life in his talk.",
         "news_6_body_3": "The conference ended after the talk.",
+        "news_7_category": "Commemoration Program",
+        "news_7_title": "Commemoration program for Ali Tepe, Orhan Ziya Diren and Osman Baş",
+        "news_7_summary": "Ali Tepe, Orhan Ziya Diren and Osman Baş were remembered at a commemoration program held at the Ali Tepe Foundation. Dr. Reşat Doğru, who chairs the foundation’s Board of Trustees, also spoke at the program.",
+        "news_7_body_1": "A commemoration program for Ali Tepe, Orhan Ziya Diren and Osman Baş was held on Saturday, December 19, 2026, at 14:00 at the Ali Tepe Health, Education and Incentive Foundation, whose Board of Trustees is chaired by former Minister of State Dr. Reşat Doğru.",
+        "news_7_body_2": "The program included the recitation of the Qur’an and prayers, and the late Ali Tepe, Orhan Ziya Diren and Osman Baş were remembered.",
+        "news_7_body_3": "Doğru also delivered a speech at the program.",
+        "news_7_body_4": "Many guests attended the commemoration program.",
+        "news_video_eyebrow": "Video",
+        "news_video_title": "Commemoration program video",
+        "news_video_note": "You can watch footage from the program on YouTube.",
+        "news_video_play": "Play video",
+        "news_video_badge": "YouTube",
+        "news_video_pending": "YouTube link will be added",
         "news_all": "All news",
         "news_back": "Back to news",
         "news_photos": "Photos",
@@ -398,6 +424,105 @@
         ]
     },
     "news": [
+        {
+            "id": 7,
+            "slug": "ali-tepe-orhan-ziya-diren-ve-osman-bas-anma-programi",
+            "date": "2026-12-19",
+            "focus": "50% 50%",
+            "photos": [
+                {
+                    "src": "/assets/images/news/anma-programi/foto_1.webp",
+                    "alt": {
+                        "tr": "Anma programında kürsüden yapılan konuşma ve dinleyiciler",
+                        "en": "A speech at the podium during the commemoration program, with the audience"
+                    }
+                },
+                {
+                    "src": "/assets/images/news/anma-programi/foto_2.webp",
+                    "alt": {
+                        "tr": "Anma programında kürsüde konuşan konuşmacı",
+                        "en": "A speaker at the podium during the commemoration program"
+                    }
+                },
+                {
+                    "src": "/assets/images/news/anma-programi/foto_3.webp",
+                    "alt": {
+                        "tr": "Dr. Reşat Doğru anma programında kürsüde konuşurken",
+                        "en": "Dr. Reşat Doğru speaking at the podium during the commemoration program"
+                    }
+                },
+                {
+                    "src": "/assets/images/news/anma-programi/foto_4.webp",
+                    "alt": {
+                        "tr": "Anma programında kürsüde konuşan konuşmacı",
+                        "en": "A speaker at the podium during the commemoration program"
+                    }
+                },
+                {
+                    "src": "/assets/images/news/anma-programi/foto_5.webp",
+                    "alt": {
+                        "tr": "Anma programında kürsüde konuşan konuşmacı",
+                        "en": "A speaker at the podium during the commemoration program"
+                    }
+                },
+                {
+                    "src": "/assets/images/news/anma-programi/foto_6.webp",
+                    "alt": {
+                        "tr": "Anma programında kürsüde konuşan konuşmacı",
+                        "en": "A speaker at the podium during the commemoration program"
+                    }
+                },
+                {
+                    "src": "/assets/images/news/anma-programi/foto_7.webp",
+                    "alt": {
+                        "tr": "Anma programında kürsüde konuşan konuşmacı",
+                        "en": "A speaker at the podium during the commemoration program"
+                    }
+                },
+                {
+                    "src": "/assets/images/news/anma-programi/foto_8.webp",
+                    "alt": {
+                        "tr": "Anma programında kürsüde konuşan konuşmacı",
+                        "en": "A speaker at the podium during the commemoration program"
+                    }
+                },
+                {
+                    "src": "/assets/images/news/anma-programi/foto_9.webp",
+                    "alt": {
+                        "tr": "Anma programında kürsüde konuşan konuşmacı",
+                        "en": "A speaker at the podium during the commemoration program"
+                    }
+                },
+                {
+                    "src": "/assets/images/news/anma-programi/foto_10.webp",
+                    "alt": {
+                        "tr": "Anma programında kürsüde konuşan konuşmacı",
+                        "en": "A speaker at the podium during the commemoration program"
+                    }
+                },
+                {
+                    "src": "/assets/images/news/anma-programi/foto_11.webp",
+                    "alt": {
+                        "tr": "Anma programında kürsüde konuşan konuşmacı",
+                        "en": "A speaker at the podium during the commemoration program"
+                    }
+                },
+                {
+                    "src": "/assets/images/news/anma-programi/foto_12.webp",
+                    "alt": {
+                        "tr": "Dr. Reşat Doğru anma programında konuşurken",
+                        "en": "Dr. Reşat Doğru speaking at the commemoration program"
+                    }
+                },
+                {
+                    "src": "/assets/images/news/anma-programi/foto_13.webp",
+                    "alt": {
+                        "tr": "Anma programında Kur’an tilaveti ve dua",
+                        "en": "Recitation of the Qur’an and prayers at the commemoration program"
+                    }
+                }
+            ]
+        },
         {
             "id": 6,
             "slug": "din-dunya-iliskisi-konferansi",

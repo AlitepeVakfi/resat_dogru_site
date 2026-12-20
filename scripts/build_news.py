@@ -103,12 +103,46 @@ def page(title, summary, path, body, item=None):
 '''
 
 
+def youtube_id(value):
+    text = str(value or '').strip()
+    if not text:
+        return ''
+    match = re.search(r'(?:youtu\.be/|[?&]v=|embed/|shorts/|live/)([A-Za-z0-9_-]{11})', text)
+    if match:
+        return match.group(1)
+    if re.fullmatch(r'[A-Za-z0-9_-]{11}', text):
+        return text
+    return ''
+
+
+def video_section(item):
+    video = item.get('video')
+    if not video:
+        return ''
+    vid = youtube_id(video.get('youtube'))
+    pending = '' if vid else (
+        f'<p class="news-video-pending" data-i18n="news_video_pending">{esc(TR["news_video_pending"])}</p>'
+    )
+    return f'''<section class="news-video-section" aria-labelledby="news-video-title-{item["id"]}">
+    <p class="news-meta" data-i18n="news_video_eyebrow">{esc(TR['news_video_eyebrow'])}</p>
+    <h2 id="news-video-title-{item["id"]}" data-i18n="news_video_title">{esc(TR['news_video_title'])}</h2>
+    <p class="news-video-note" data-i18n="news_video_note">{esc(TR['news_video_note'])}</p>
+    <div class="news-video-frame" data-youtube="{esc(vid)}">
+        <img src="{esc(video['poster'])}" alt="" loading="lazy" decoding="async">
+        <button type="button" class="news-video-play" data-i18n-aria-label="news_video_play" aria-label="{esc(TR['news_video_play'])}"><span aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button>
+        <span class="news-video-badge" data-i18n="news_video_badge">{esc(TR['news_video_badge'])}</span>
+    </div>
+    {pending}
+</section>'''
+
+
 def detail(item):
     key = f'news_{item["id"]}'
     body_keys = sorted((key_name for key_name in TR if key_name.startswith(key + '_body_')), key=lambda name: int(name.rsplit('_', 1)[1]))
     paragraphs = '\n'.join(translated('p', name) for name in body_keys)
     images = '\n'.join(f'<button type="button" data-lightbox data-i18n-aria-label="news_open_photo" aria-label="{TR["news_open_photo"]}">{photo(item, index)}</button>' for index in range(1, len(item['photos'])))
     gallery = f'<section class="news-photo-section">{translated("h2", "news_photos")}<div class="news-gallery">{images}</div></section>' if images else ''
+    video = video_section(item)
     related = '\n'.join(card(other) for other in NEWS if other['id'] != item['id'])
     return f'''<div class="news-page-wrapper">
     <nav class="news-breadcrumb" aria-label="Breadcrumb"><a href="/" data-i18n="news_home">{TR['news_home']}</a><span aria-hidden="true">/</span><a href="/haberler/" data-i18n="news_title">{TR['news_title']}</a></nav>
@@ -116,6 +150,7 @@ def detail(item):
         <header class="news-story-heading">{metadata(item)}{translated('h1', key + '_title')}{translated('p', key + '_summary', 'news-story-summary')}</header>
         <button type="button" class="news-story-cover" data-lightbox data-i18n-aria-label="news_open_photo" aria-label="{TR['news_open_photo']}">{photo(item, 0, eager=True)}</button>
         <div class="news-story-body">{paragraphs}</div>
+        {video}
         {gallery}
         <a class="news-more news-back" href="/haberler/"><span aria-hidden="true">← </span><span data-i18n="news_back">{TR['news_back']}</span></a>
     </article>
@@ -138,6 +173,8 @@ def main():
         for image in item['photos']:
             if not (ROOT / image['src'].lstrip('/')).is_file():
                 raise ValueError(f'Missing news photo: {image["src"]}')
+        if item.get('video') and not (ROOT / item['video']['poster'].lstrip('/')).is_file():
+            raise ValueError(f'Missing news video poster: {item["video"]["poster"]}')
         for name in TR:
             if name.startswith(f'news_{item["id"]}_') and name not in DATA['en']:
                 raise ValueError(f'Missing English translation: {name}')
