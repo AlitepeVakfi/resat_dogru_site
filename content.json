@@ -196,6 +196,12 @@
         "news_7_body_2": "Programda Kur’an-ı Kerim tilaveti ve dualar edildi, merhumların hatıraları yâd edildi.",
         "news_7_body_3": "Doğru da programda bir konuşma yaptı.",
         "news_7_body_4": "Anma programına çok sayıda davetli katıldı.",
+        "news_8_category": "Konferans",
+        "news_8_title": "“Türk Milliyetçiliğinin Dünü ve Bugünü” konferansı",
+        "news_8_summary": "Ali Tepe Vakfı’nda düzenlenen “Türk Milliyetçiliğinin Dünü ve Bugünü” konferansına Yazar Cemal Yavuz konuşmacı olarak katıldı. Vakfın mütevelli heyeti başkanlığını yürüten Dr. Reşat Doğru’nun davetiyle düzenlenen programda Türk milliyetçiliğinin dünü ve bugünü ele alındı.",
+        "news_8_body_1": "Eski Devlet Bakanı Dr. Reşat Doğru’nun mütevelli heyeti başkanlığını yürüttüğü Ali Tepe Sağlık, Eğitim ve Teşvik Vakfı’nda “Türk Milliyetçiliğinin Dünü ve Bugünü” konferansı, 26 Aralık 2026 Cumartesi günü saat 14.00’te yapıldı. Konferansa Yazar Cemal Yavuz konuşmacı olarak katıldı.",
+        "news_8_body_2": "Doğru’nun davetiyle düzenlenen programda Yazar Cemal Yavuz, Türk milliyetçiliğinin dününü ve bugününü ele aldı.",
+        "news_8_body_3": "Konferansa çok sayıda davetli katıldı. Programın ardından Yazar Cemal Yavuz’un kitapları katılımcılara dağıtıldı.",
         "news_video_eyebrow": "Video",
         "news_video_title": "Anma programı videosu",
         "news_video_note": "Programdan görüntüleri YouTube üzerinden izleyebilirsiniz.",
@@ -398,6 +404,12 @@
         "news_7_body_2": "The program included the recitation of the Qur’an and prayers, and the late Ali Tepe, Orhan Ziya Diren and Osman Baş were remembered.",
         "news_7_body_3": "Doğru also delivered a speech at the program.",
         "news_7_body_4": "Many guests attended the commemoration program.",
+        "news_8_category": "Conference",
+        "news_8_title": "The “Past and Present of Turkish Nationalism” conference",
+        "news_8_summary": "Writer Cemal Yavuz was the speaker at the “Past and Present of Turkish Nationalism” conference held at the Ali Tepe Foundation. The program, organized at the invitation of Dr. Reşat Doğru, who chairs the foundation’s Board of Trustees, examined Turkish nationalism past and present.",
+        "news_8_body_1": "The “Past and Present of Turkish Nationalism” conference was held on Saturday, December 26, 2026, at 14:00 at the Ali Tepe Health, Education and Incentive Foundation, whose Board of Trustees is chaired by former Minister of State Dr. Reşat Doğru. Writer Cemal Yavuz was the speaker.",
+        "news_8_body_2": "The program was organized at the invitation of Doğru, and Writer Cemal Yavuz discussed Turkish nationalism past and present in his talk.",
+        "news_8_body_3": "Many guests attended the conference. Writer Cemal Yavuz’s books were distributed to participants after the program.",
         "news_video_eyebrow": "Video",
         "news_video_title": "Commemoration program video",
         "news_video_note": "You can watch footage from the program on YouTube.",
@@ -424,6 +436,42 @@
         ]
     },
     "news": [
+        {
+            "id": 8,
+            "slug": "turk-milliyetciliginin-dunu-ve-bugunu-konferansi",
+            "date": "2026-12-26",
+            "focus": "80% 50%",
+            "photos": [
+                {
+                    "src": "/assets/images/news/turk-milliyetciliginin-dunu-ve-bugunu/foto_1.webp",
+                    "alt": {
+                        "tr": "Konferansta konuşmacı mikrofonla hitap ederken dinleyiciler",
+                        "en": "The speaker addressing the audience with a microphone at the conference"
+                    }
+                },
+                {
+                    "src": "/assets/images/news/turk-milliyetciliginin-dunu-ve-bugunu/foto_2.webp",
+                    "alt": {
+                        "tr": "Kürsüde konuşma yapan konuşmacı ve dinleyiciler",
+                        "en": "A speaker at the podium addressing the audience"
+                    }
+                },
+                {
+                    "src": "/assets/images/news/turk-milliyetciliginin-dunu-ve-bugunu/foto_3.webp",
+                    "alt": {
+                        "tr": "Konferansı takip eden davetliler",
+                        "en": "Guests following the conference"
+                    }
+                },
+                {
+                    "src": "/assets/images/news/turk-milliyetciliginin-dunu-ve-bugunu/foto_4.webp",
+                    "alt": {
+                        "tr": "Konferansa katılan davetliler",
+                        "en": "Guests attending the conference"
+                    }
+                }
+            ]
+        },
         {
             "id": 7,
             "slug": "ali-tepe-orhan-ziya-diren-ve-osman-bas-anma-programi",

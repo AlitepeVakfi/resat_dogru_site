@@ -11,7 +11,7 @@ let currentLang = 'tr';
 // =====================
 async function loadContent() {
     try {
-        const response = await fetch('/content.json?v=20261220-anma-programi-1', { cache: 'no-cache' });
+        const response = await fetch('/content.json?v=20261227-turk-milliyetciligi-2', { cache: 'no-cache' });
         const data = await response.json();
         translations = data;
 
