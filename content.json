@@ -479,10 +479,17 @@
             "focus": "50% 50%",
             "photos": [
                 {
+                    "src": "/assets/images/news/anma-programi/kapak.webp",
+                    "alt": {
+                        "tr": "Anma programına katılan davetliler",
+                        "en": "Guests attending the commemoration program"
+                    }
+                },
+                {
                     "src": "/assets/images/news/anma-programi/foto_1.webp",
                     "alt": {
-                        "tr": "Anma programında kürsüden yapılan konuşma ve dinleyiciler",
-                        "en": "A speech at the podium during the commemoration program, with the audience"
+                        "tr": "Dr. Reşat Doğru anma programında kürsüde konuşurken",
+                        "en": "Dr. Reşat Doğru speaking at the podium during the commemoration program"
                     }
                 },
                 {
@@ -495,8 +502,8 @@
                 {
                     "src": "/assets/images/news/anma-programi/foto_3.webp",
                     "alt": {
-                        "tr": "Dr. Reşat Doğru anma programında kürsüde konuşurken",
-                        "en": "Dr. Reşat Doğru speaking at the podium during the commemoration program"
+                        "tr": "Anma programında kürsüde konuşan konuşmacı",
+                        "en": "A speaker at the podium during the commemoration program"
                     }
                 },
                 {
@@ -537,33 +544,12 @@
                 {
                     "src": "/assets/images/news/anma-programi/foto_9.webp",
                     "alt": {
-                        "tr": "Anma programında kürsüde konuşan konuşmacı",
-                        "en": "A speaker at the podium during the commemoration program"
-                    }
-                },
-                {
-                    "src": "/assets/images/news/anma-programi/foto_10.webp",
-                    "alt": {
-                        "tr": "Anma programında kürsüde konuşan konuşmacı",
-                        "en": "A speaker at the podium during the commemoration program"
-                    }
-                },
-                {
-                    "src": "/assets/images/news/anma-programi/foto_11.webp",
-                    "alt": {
-                        "tr": "Anma programında kürsüde konuşan konuşmacı",
-                        "en": "A speaker at the podium during the commemoration program"
-                    }
-                },
-                {
-                    "src": "/assets/images/news/anma-programi/foto_12.webp",
-                    "alt": {
                         "tr": "Dr. Reşat Doğru anma programında konuşurken",
                         "en": "Dr. Reşat Doğru speaking at the commemoration program"
                     }
                 },
                 {
-                    "src": "/assets/images/news/anma-programi/foto_13.webp",
+                    "src": "/assets/images/news/anma-programi/foto_10.webp",
                     "alt": {
                         "tr": "Anma programında Kur’an tilaveti ve dua",
                         "en": "Recitation of the Qur’an and prayers at the commemoration program"
